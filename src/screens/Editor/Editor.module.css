@@ -1,0 +1,142 @@
+.container {
+  max-width: 900px;
+  padding: 10px 40px;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.topBar {
+  margin-bottom: 40px;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  color: #6b7280;
+  cursor: pointer;
+  font-size: 0.95rem;
+  padding: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.2s;
+  font-weight: 500;
+}
+
+.backBtn:hover {
+  color: #111827;
+  text-decoration: underline;
+}
+
+.titleInput {
+  width: 100%;
+  border: none;
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #37352f;
+  outline: none;
+  background: transparent;
+  margin-bottom: 24px;
+  padding: 0;
+  line-height: 1.2;
+}
+
+.titleInput::placeholder {
+  color: #e5e7eb;
+}
+
+.editorWrapper {
+  font-size: 1.1rem;
+  color: #374151;
+  line-height: 1.7;
+}
+
+.saveButton {
+  background: #202020;
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.saveButton:hover {
+  background: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.saveButton:active {
+  transform: translateY(0);
+}
+
+.saveButton:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.conflictBanner {
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.conflictHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.conflictActions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.secondaryBtn, .dangerBtn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.secondaryBtn {
+  background: white;
+  border: 1px solid #dc2626;
+  color: #dc2626;
+}
+
+.secondaryBtn:hover {
+  background: #fff5f5;
+}
+
+.dangerBtn {
+  background: #dc2626;
+  border: none;
+  color: white;
+}
+
+.dangerBtn:hover {
+  background: #b91c1c;
+}

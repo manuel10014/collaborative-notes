@@ -1,0 +1,97 @@
+:root {
+  --color-bg: #ffffff;
+  --color-text: #37352f;
+  --color-gray: #9b9a97;
+  --color-hover: #f1f0ef;
+  --color-border: #e9e9e7;
+  --color-blue: #2383e2;
+  --color-red: #e03e3e;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: block; 
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+.rsw-editor {
+  border: 1px solid var(--color-border) !important;
+  border-radius: 8px !important;
+  min-height: 400px;
+  background: white;
+  transition: all 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+}
+
+.rsw-editor:focus-within {
+  border-color: var(--color-blue) !important;
+  box-shadow: 0 0 0 4px rgba(35, 131, 226, 0.15) !important;
+}
+
+.rsw-toolbar {
+  background: #fbfbfa !important;
+  border: none !important;
+  border-bottom: 1px solid var(--color-border) !important;
+  padding: 8px 12px !important;
+  display: flex !important;
+  gap: 4px !important;
+  flex-wrap: wrap;
+  border-radius: 8px 8px 0 0 !important;
+}
+
+.rsw-btn {
+  color: var(--color-text) !important;
+  background: transparent !important;
+  border-radius: 4px !important;
+  width: 32px !important;
+  height: 32px !important;
+  padding: 4px !important;
+  cursor: pointer !important;
+  transition: all 0.1s;
+  
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.rsw-btn:hover {
+  background: rgba(0, 0, 0, 0.06) !important;
+  color: black !important;
+}
+
+.rsw-btn[data-active="true"] {
+  background: #e1e1e0 !important;
+  color: var(--color-blue) !important;
+}
+
+.rsw-separator {
+  display: none !important;
+}
